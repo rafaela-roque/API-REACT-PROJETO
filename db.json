@@ -16,165 +16,121 @@
   "categorias": [
     {
       "id": 1,
-      "nome": "Bolos de Festa",
-      "identificador": "bolos-de-festa",
-      "imagem": "/images/categories/bolos_de_festa.png"
+      "nome": "Pães",
+      "identificador": "paes",
+      "imagem": null
     },
     {
       "id": 2,
-      "nome": "Tortas Francesas",
-      "identificador": "tortas-francesas",
-      "imagem": "/images/categories/tortas_francesas.png"
+      "nome": "Fermentação Natural",
+      "identificador": "fermentacao-natural",
+      "imagem": null
     },
     {
       "id": 3,
-      "nome": "Bolos Caseiros",
-      "identificador": "bolos-caseiros",
-      "imagem": "/images/categories/bolos_caseiros.png"
+      "nome": "Integrais e Grãos",
+      "identificador": "integrais-e-graos",
+      "imagem": null
     },
     {
       "id": 4,
-      "nome": "Café",
-      "identificador": "cafe",
+      "nome": "Para Sanduíches",
+      "identificador": "para-sanduiches",
       "imagem": null
     },
     {
       "id": 5,
-      "nome": "Chocolate",
-      "identificador": "chocolate",
+      "nome": "Mais Pedidos",
+      "identificador": "mais-pedidos",
       "imagem": null
     },
     {
       "id": 6,
-      "nome": "Bolo",
-      "identificador": "bolo",
-      "imagem": null
-    },
-    {
-      "id": 7,
-      "nome": "Frutas",
-      "identificador": "frutas",
-      "imagem": null
-    },
-    {
-      "id": 8,
-      "nome": "Pistache",
-      "identificador": "pistache",
+      "nome": "Pães Doces",
+      "identificador": "paes-doces",
       "imagem": null
     }
   ],
   "produtos": [
     {
       "id": 1,
-      "nome": "Le Grand Chocolat",
-      "descricaoCurta": "Mousse de chocolate belga 70%, praliné de avelãs e biscuit de cacau.",
-      "descricaoLonga": "Camadas de mousse de chocolate belga 70%, praliné de avelãs e biscuit de cacau. Uma opção intensa para quem aprecia chocolate.",
-      "precoPorKg": 185,
+      "nome": "Pão de fermentação natural",
+      "descricaoCurta": "Casca crocante, miolo aberto e 24 h de fermentação lenta.",
+      "descricaoLonga": "Nosso pão mais pedido. A massa descansa 24 horas com fermento natural, o que dá sabor levemente azedinho, casca bem crocante e miolo aberto, úmido e macio. Fica ótimo com manteiga, azeite ou como base para torradas.",
+      "precoPorKg": 22,
       "ativo": true,
-      "imagem": "/images/products/le_grand_chocolat.png",
-      "categoriaIds": [
-        1,
-        5,
-        6
-      ]
+      "imagem": "/images/products/pao1.webp",
+      "categoriaIds": [1, 2, 5]
     },
     {
       "id": 2,
-      "nome": "Opera Éternelle",
-      "descricaoCurta": "O clássico parisiense: café arábica, chocolate amargo e biscuit joconde.",
-      "descricaoLonga": "Um ícone da pâtisserie francesa, o Gâteau Opéra combina camadas de biscuit joconde embebidas em xarope de café, creme de manteiga de café e ganache de chocolate belga 70%.",
-      "precoPorKg": 185,
+      "nome": "Pão rústico",
+      "descricaoCurta": "Assado em forno de lastro, com crosta dourada e farinhada.",
+      "descricaoLonga": "Assado em forno de lastro, o pão rústico tem crosta dourada, farinhada por fora e miolo macio e saboroso. Combina com o café da manhã, com sopas e com tábuas de frios.",
+      "precoPorKg": 19,
       "ativo": true,
-      "imagem": "/images/products/opera_eternelle.png",
-      "categoriaIds": [
-        2,
-        4,
-        5,
-        6
-      ]
+      "imagem": "/images/products/pao2.webp",
+      "categoriaIds": [1]
     },
     {
       "id": 3,
-      "nome": "Fraisier Classique",
-      "descricaoCurta": "Morangos frescos, creme leve e massa delicada.",
-      "descricaoLonga": "Uma sobremesa francesa com morangos frescos e creme leve entre camadas macias de massa. Ideal para celebrações.",
-      "precoPorKg": 175,
+      "nome": "Pão multigrãos",
+      "descricaoCurta": "Linhaça, girassol e gergelim sobre uma massa integral macia.",
+      "descricaoLonga": "Massa integral macia com linhaça, girassol e gergelim, com a textura crocante das sementes por dentro. Vai bem com queijos, pastas e ovos no café da manhã.",
+      "precoPorKg": 18,
       "ativo": true,
-      "imagem": "/images/products/fraisier_classique.png",
-      "categoriaIds": [
-        1,
-        2,
-        6,
-        7
-      ]
+      "imagem": "/images/products/pao3.jpg",
+      "categoriaIds": [1, 3, 5]
     },
     {
       "id": 4,
-      "nome": "Mille Feuille",
-      "descricaoCurta": "Massa folhada crocante e creme de confeiteiro.",
-      "descricaoLonga": "Folhas finas de massa crocante intercaladas com creme de confeiteiro, em uma receita inspirada na tradição francesa.",
-      "precoPorKg": 160,
+      "nome": "Pão italiano",
+      "descricaoCurta": "Miolo úmido e alveolado, ótimo para torradas e sanduíches.",
+      "descricaoLonga": "Miolo úmido e alveolado, com casca fina e dourada. É o pão de sanduíche e de torrada, daqueles que pedem azeite e tomate.",
+      "precoPorKg": 21,
       "ativo": true,
-      "imagem": "/images/products/mille_feuille.png",
-      "categoriaIds": [
-        2
-      ]
+      "imagem": "/images/products/pao4.webp",
+      "categoriaIds": [1, 4]
     },
     {
       "id": 5,
-      "nome": "Citron d'Or",
-      "descricaoCurta": "Creme de limão com equilíbrio entre doçura e acidez.",
-      "descricaoLonga": "Sobremesa de limão com creme cítrico e acabamento delicado, pensada para quem prefere sabores frescos.",
-      "precoPorKg": 155,
+      "nome": "Baguete tradicional",
+      "descricaoCurta": "Casca fina e estalante, miolo leve e cheio de alvéolos.",
+      "descricaoLonga": "Assada todas as manhãs, a baguete tem casca fina que estala ao partir e miolo leve e macio. Perfeita para acompanhar queijos, patês e sopas, ou para fazer sanduíches.",
+      "precoPorKg": 14,
       "ativo": true,
-      "imagem": "/images/products/citron_d'or.png",
-      "categoriaIds": [
-        2,
-        7
-      ]
+      "imagem": "/images/products/pao5.jpg",
+      "categoriaIds": [1, 4]
     },
     {
       "id": 6,
-      "nome": "Pistache Royal",
-      "descricaoCurta": "Creme de pistache e camadas macias para ocasiões especiais.",
-      "descricaoLonga": "Bolo de celebração com creme de pistache e camadas leves. O sabor do pistache é o destaque da receita.",
-      "precoPorKg": 195,
+      "nome": "Focaccia de alecrim",
+      "descricaoCurta": "Macia por dentro, azeitada e perfumada com alecrim e sal.",
+      "descricaoLonga": "Pão achatado, macio e úmido, regado com azeite e finalizado com alecrim e flor de sal. Pode ser servido morno, como entrada, ou recheado em sanduíches.",
+      "precoPorKg": 24,
       "ativo": true,
-      "imagem": "/images/products/pistache_royal.png",
-      "categoriaIds": [
-        1,
-        6,
-        8
-      ]
-    }
-  ],
-  "avaliacoes": [
-    {
-      "id": 1,
-      "produtoId": 2,
-      "userId": 1,
-      "nomeAutor": "Juliana Mendes",
-      "nota": 9.5,
-      "comentario": "O equilíbrio entre o café e o chocolate é perfeito. A textura é maravilhosa.",
-      "criadoEm": "2026-11-08T14:00:00.000Z"
+      "imagem": "/images/products/pao6.avif",
+      "categoriaIds": [1]
     },
     {
-      "id": 2,
-      "produtoId": 2,
-      "userId": 2,
-      "nomeAutor": "Ana Costa",
-      "nota": 10,
-      "comentario": "Camadas delicadas e sabor marcante. Gostei muito!",
-      "criadoEm": "2026-11-07T16:00:00.000Z"
+      "id": 7,
+      "nome": "Pão de centeio",
+      "descricaoCurta": "Sabor marcante, massa densa e úmida, com fermentação lenta.",
+      "descricaoLonga": "Pão de massa densa e úmida, feito com farinha de centeio e fermentação lenta. Tem sabor intenso e combina muito bem com queijos curados, embutidos e manteiga.",
+      "precoPorKg": 23,
+      "ativo": true,
+      "imagem": "/images/products/pao7.jpg",
+      "categoriaIds": [1, 2, 3]
     },
     {
-      "id": 3,
-      "produtoId": 1,
-      "userId": 1,
-      "nomeAutor": "Juliana Mendes",
-      "nota": 9.5,
-      "comentario": "Chocolate intenso e uma apresentação linda.",
-      "criadoEm": "2026-11-06T12:00:00.000Z"
+      "id": 8,
+      "nome": "Brioche",
+      "descricaoCurta": "Massa amanteigada, macia e levemente doce.",
+      "descricaoLonga": "Massa rica em manteiga e ovos, bem macia e levemente adocicada, com casca dourada e brilhante. Ótimo para o café da manhã, com geleia, ou para hambúrgueres e sanduíches especiais.",
+      "precoPorKg": 20,
+      "ativo": true,
+      "imagem": "/images/products/pao8.webp",
+      "categoriaIds": [1, 6]
     }
   ]
 }
