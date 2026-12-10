@@ -84,13 +84,13 @@
     },
     {
       "id": 4,
-      "nome": "Pão italiano",
+      "nome": "Pão de queijo",
       "descricaoCurta": "Miolo úmido e alveolado, ótimo para torradas e sanduíches.",
       "descricaoLonga": "Miolo úmido e alveolado, com casca fina e dourada. É o pão de sanduíche e de torrada, daqueles que pedem azeite e tomate.",
       "precoPorKg": 21,
       "ativo": true,
       "imagem": "/images/products/pao4.webp",
-      "categoriaIds": [1, 4]
+      "categoriaIds": [1, 4, 5]
     },
     {
       "id": 5,
